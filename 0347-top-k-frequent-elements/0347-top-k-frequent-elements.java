@@ -13,13 +13,22 @@ class Solution {
 
         Comparator<Integer> com = (a,b) -> Integer.compare(map.get(b), map.get(a));
 
-        List<Integer> list = new ArrayList<>(map.keySet());
+        PriorityQueue<Integer> pq = new PriorityQueue<>(
+            (a, b) -> Integer.compare(map.get(a), map.get(b))
+        );
 
-        Collections.sort(list , com);
+        for(int key : map.keySet()) {
+
+            pq.offer(key);
+
+            if(pq.size() > k) {
+                pq.poll();
+            }
+        }
 
         int arr[] = new int[k];
         for(int i=0;i<k;i++){
-            arr[i] = list.get(i);
+            arr[i] = pq.poll();
         }
         return arr;
 
