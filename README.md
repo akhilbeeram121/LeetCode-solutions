@@ -66,4 +66,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/akhilbeeram121/LeetCode-solutions/tree/master/0084-largest-rectangle-in-histogram) |
+## String
+|  |
+| ------- |
+| [1844-replace-all-digits-with-characters](https://github.com/akhilbeeram121/LeetCode-solutions/tree/master/1844-replace-all-digits-with-characters) |
 <!---LeetCode Topics End-->
