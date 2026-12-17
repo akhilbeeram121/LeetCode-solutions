@@ -70,4 +70,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1844-replace-all-digits-with-characters](https://github.com/akhilbeeram121/LeetCode-solutions/tree/master/1844-replace-all-digits-with-characters) |
+## Math
+|  |
+| ------- |
+| [0007-reverse-integer](https://github.com/akhilbeeram121/LeetCode-solutions/tree/master/0007-reverse-integer) |
 <!---LeetCode Topics End-->
