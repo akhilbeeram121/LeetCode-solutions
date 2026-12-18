@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/akhilbeeram121/LeetCode-solutions/tree/master/0049-group-anagrams) |
 | [0084-largest-rectangle-in-histogram](https://github.com/akhilbeeram121/LeetCode-solutions/tree/master/0084-largest-rectangle-in-histogram) |
 | [0128-longest-consecutive-sequence](https://github.com/akhilbeeram121/LeetCode-solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0347-top-k-frequent-elements](https://github.com/akhilbeeram121/LeetCode-solutions/tree/master/0347-top-k-frequent-elements) |
@@ -11,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/akhilbeeram121/LeetCode-solutions/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/akhilbeeram121/LeetCode-solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0347-top-k-frequent-elements](https://github.com/akhilbeeram121/LeetCode-solutions/tree/master/0347-top-k-frequent-elements) |
 | [2295-replace-elements-in-an-array](https://github.com/akhilbeeram121/LeetCode-solutions/tree/master/2295-replace-elements-in-an-array) |
@@ -21,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/akhilbeeram121/LeetCode-solutions/tree/master/0049-group-anagrams) |
 | [0347-top-k-frequent-elements](https://github.com/akhilbeeram121/LeetCode-solutions/tree/master/0347-top-k-frequent-elements) |
 ## Heap (Priority Queue)
 |  |
@@ -69,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/akhilbeeram121/LeetCode-solutions/tree/master/0049-group-anagrams) |
 | [1844-replace-all-digits-with-characters](https://github.com/akhilbeeram121/LeetCode-solutions/tree/master/1844-replace-all-digits-with-characters) |
 ## Math
 |  |
